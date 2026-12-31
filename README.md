@@ -18,6 +18,10 @@ A system with no settings shows "Not connected". "Show sample data" previews the
 - `lib/session.ts` and `proxy.ts` handle sign-in. Without `DASHBOARD_PASSWORD` and `SESSION_SECRET` nobody can get in. Changing the password signs out every device.
 - `components/` is the interface.
 
+## Asana
+
+`/asana` shows the open tasks assigned to me, grouped and sorted by due date, one tab per account, and adds new ones. `lib/asana.ts` finds the "Канбан декомпозиции" field by name, because its ID and stages differ between accounts.
+
 ## Nastigatel
 
 The bot runs under systemd and has no HTTP endpoint. To connect it, the server needs a small service with a status URL and a restart URL (POST), both protected by a bearer token.

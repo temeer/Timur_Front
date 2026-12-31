@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { sampleSnapshot } from "@/lib/sample";
 import type { Snapshot } from "@/lib/types";
 import { Business } from "./business";
+import { Nav } from "./nav";
 import { Systems } from "./systems";
 import { Today } from "./today";
 
@@ -66,6 +67,7 @@ export function Desk() {
   return (
     <div className="desk">
       <header className="top">
+        <Nav current="/" />
         <p className="top-date">
           {snapshot && new Date(snapshot.takenAt).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" })}
         </p>
